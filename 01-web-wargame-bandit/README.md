@@ -12,6 +12,9 @@ Simulate a lightweight, isolated web target inside a lab VLAN to practice inspec
 * **Display:** 0.96" I2C OLED (`SSD1306`, address `0x3C`) wired via jumpers (`SDA` on `GPIO 21` / `D21`, `SCL` on `GPIO 22` / `D22`, `GND`, and `3V3`)
 * **Indicator:** ESP32 onboard LED (`GPIO 2`) and real-time status updates on the OLED display
 * **Network:** Segmented in a dedicated VLAN on a managed switch, isolated from the main network with no public internet exposure
+  
+## Lab Setup in Action
+![ESP32 Web Wargame running with I2C OLED display on breadboard](assets/esp32-oled-wargame-running.jpg)
 
 ## Concepts Practiced
 * Information disclosure via HTML markup and custom HTTP response headers.
