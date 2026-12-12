@@ -14,7 +14,7 @@ Simulate a lightweight, isolated web target inside a lab VLAN to practice inspec
 * **Network:** Segmented in a dedicated VLAN on a managed switch, isolated from the main network with no public internet exposure
   
 ## Lab Setup in Action
-![ESP32 Web Wargame running with I2C OLED display on breadboard](01-web-wargame-bandit/bandit.jpg)
+![ESP32 Web Wargame running with I2C OLED display on breadboard](bandit.jpg)
 
 ## Concepts Practiced
 * Information disclosure via HTML markup and custom HTTP response headers.
