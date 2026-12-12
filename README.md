@@ -1,2 +1,2 @@
 # esp32-cybersec-lab
-ESP32 cibersecurity lab. 
+Cybersecurity projects, experiments and practical labs involving ESP32, IoT, network security and embedded systems.
